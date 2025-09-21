@@ -23,6 +23,7 @@ class ProductViewModel : ViewModel() {
     private val _nameColor = MutableLiveData(colors.first())
     val nameColor: LiveData<Int> get() = _nameColor
 
+
     // TODO(Equipo): Implementar la lógica para cambiar el producto y color.
     fun changeProduct() {
         val productList = listOf(

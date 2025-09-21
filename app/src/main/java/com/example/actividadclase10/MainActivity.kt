@@ -43,7 +43,7 @@ class MainActivity : ComponentActivity() {
 fun MainScreen(vm: ProductViewModel) {
 
     val product by vm.product.observeAsState(initial = null)
-    val nameColor by vm.nameColor.observeAsState(initial = Color.Black)
+    val nameColor by vm.nameColor.observeAsState(initial = Color.Blue)
 
 
     Column(
@@ -55,6 +55,7 @@ fun MainScreen(vm: ProductViewModel) {
         product?.let {
             Text(
                 text = "Nombre: ${it.name}",
+
             )
             Text(text = "Precio: $${it.price}")
         } ?: Text("Cargando producto...")
